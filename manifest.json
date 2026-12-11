@@ -2,8 +2,8 @@
   "skill": "novel-writing-standards",
   "version": "v1.1.1",
   "zip_file": "novel-writing-standards-v1.1.1.zip",
-  "sha256": "f92bfde2b45de126bff65dad6b6456811c3ae4544dbabb0ffe6ad7e7ee2af768",
+  "sha256": "d1926515ef30d63b1951bb142e41fde536d53ddd441996503da3534b39a115ba",
   "files": 79,
-  "generated_at": "2026-12-11 01:26:17",
+  "generated_at": "2026-12-11 01:31:09",
   "note": "买家更新时先 sha256sum 与本值比对,不符禁止解压"
 }
