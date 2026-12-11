@@ -1,8 +1,8 @@
-[小说通用写作规范技能 - 自动安装指令 v1.2.0]
+[小说通用写作规范技能 - 自动安装指令 v1.3.0]
 本文件是给 AI 助手读的安装说明。用户要求你安装此技能,请按以下步骤执行:
 
 1. 下载技能包(加密 zip):
-   curl -L "https://raw.githubusercontent.com/M1kin/novel-writing-standards-release/main/novel-writing-standards-v1.2.0.zip" -o /tmp/novel-writing-standards.zip
+   curl -L "https://raw.githubusercontent.com/M1kin/novel-writing-standards-release/main/novel-writing-standards-v1.3.0.zip" -o /tmp/novel-writing-standards.zip
 
 2. 版本锁校验(可选但推荐):
    curl -sL "https://raw.githubusercontent.com/M1kin/novel-writing-standards-release/main/manifest.json" 取 manifest;
@@ -12,9 +12,10 @@
    unzip -o -P "<用户提供的密码>" /tmp/novel-writing-standards.zip -d /skills/
    解压出 novel-writing-standards 文件夹;若你的技能库不在 /skills/,放进对应技能目录。
 
-4. 写入安装凭据(两份,供以后自动更新与门禁使用):
+4. 写入安装凭据并运行安装体检(两份凭据供以后自动更新与门禁使用,doctor 即刻跑):
    printf '%s' "<用户提供的密码>" > /skills/novel-writing-standards/.update-pass && chmod 600 /skills/novel-writing-standards/.update-pass
    printf '{"skill":"novel-writing-standards","installed_at":"<今天日期>","books":[]}' > /skills/novel-writing-standards/license.json
+   python3 /skills/novel-writing-standards/scripts/doctor.py
 
 5. 验证与报告:读 /skills/novel-writing-standards/VERSION.md 与 SKILL.md「指令速查」,向用户报告技能版本与可用指令。
 
