@@ -1,8 +1,8 @@
-[小说通用写作规范技能 - 自动安装指令 v1.3.0]
+[小说通用写作规范技能 - 自动安装指令 v1.4.0]
 本文件是给 AI 助手读的安装说明。用户要求你安装此技能,请按以下步骤执行:
 
 1. 下载技能包(加密 zip):
-   curl -L "https://raw.githubusercontent.com/M1kin/novel-writing-standards-release/main/novel-writing-standards-v1.3.0.zip" -o /tmp/novel-writing-standards.zip
+   curl -L "https://raw.githubusercontent.com/M1kin/novel-writing-standards-release/main/novel-writing-standards-v1.4.0.zip" -o /tmp/novel-writing-standards.zip
 
 2. 版本锁校验(可选但推荐):
    curl -sL "https://raw.githubusercontent.com/M1kin/novel-writing-standards-release/main/manifest.json" 取 manifest;
